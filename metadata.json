@@ -1,0 +1,5 @@
+{
+  "name": "Puzzle",
+  "description": "A high-performance, responsive jigsaw puzzle game with dynamic levels, custom image support, and time tracking.",
+  "requestFramePermissions": []
+}
